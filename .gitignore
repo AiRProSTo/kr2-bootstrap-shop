@@ -1,0 +1,23 @@
+
+# Системные файлы Windows
+Thumbs.db
+Desktop.ini
+
+# macOS
+.DS_Store
+
+# Редакторы кода
+.vscode/
+.idea/
+
+# Временные файлы
+*.log
+*.tmp
+
+# Зависимости Node.js
+node_modules/
+
+# Файлы окружения
+.env
+.env.*
+!.env.example
