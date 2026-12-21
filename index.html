@@ -1,6 +1,7 @@
 
 <!DOCTYPE html>
 <html lang="ru">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -15,15 +16,17 @@
     crossorigin="anonymous"
   >
 
-  <!-- Наши собственные стили -->
+  <!-- Собственные стили -->
   <link rel="stylesheet" href="css/custom.css">
 </head>
 
 <body>
 
+  <!-- Шапка сайта и навигация -->
   <header>
     <nav class="navbar navbar-expand-lg bg-dark"
          data-bs-theme="dark">
+
       <div class="container">
 
         <a class="navbar-brand fw-bold" href="index.html">
@@ -38,10 +41,12 @@
           aria-controls="mainNavbar"
           aria-expanded="false"
           aria-label="Открыть меню">
+
           <span class="navbar-toggler-icon"></span>
         </button>
 
         <div class="collapse navbar-collapse" id="mainNavbar">
+
           <ul class="navbar-nav ms-auto">
 
             <li class="nav-item">
@@ -59,142 +64,183 @@
             </li>
 
             <li class="nav-item">
-              <a class="nav-link" href="product.html">
-                Товар
-              </a>
-            </li>
-
-            <li class="nav-item">
               <a class="nav-link" href="order.html">
                 Оформить заказ
               </a>
             </li>
 
-          </ul>
-        </div>
+            <li class="nav-item">
+              <a class="nav-link" href="contacts.html">
+                Контакты
+              </a>
+            </li>
 
+          </ul>
+
+        </div>
       </div>
     </nav>
   </header>
 
   <main>
+
+    <!-- Приветственный блок -->
     <section class="bg-light py-5">
-    <div class="container text-center">
-    <h1 class="display-5 fw-bold mb-3">
-      Добро пожаловать в ShopProject
-    </h1>
 
-    <p class="lead text-secondary mb-4">
-      Компьютерная техника и аксессуары
-      для работы, учёбы и игр.
-    </p>
+      <div class="container text-center">
 
-    <a href="catalog.html" class="btn btn-primary btn-lg">
-      Перейти в каталог
-    </a>
-  </div>
-</section>
+        <h1 class="display-5 fw-bold mb-3">
+          Добро пожаловать в ShopProject
+        </h1>
 
-<section class="container py-5">
-  <h2 class="mb-4">Популярные товары</h2>
+        <p class="lead text-secondary mb-4">
+          Компьютерная техника и аксессуары
+          для работы, учёбы и игр.
+        </p>
 
-  <div class="row g-4">
+        <a href="catalog.html" class="btn btn-primary btn-lg">
+          Перейти в каталог
+        </a>
 
-    <!-- Клавиатура -->
-    <div class="col-12 col-md-6 col-lg-4">
-      <article class="card h-100">
-        <img
-          src="images/akko-3098n.jpg"
-          class="card-img-top product-image"
-          alt="Механическая клавиатура Akko 3098N"
-          loading="lazy"
-          >
-        <div class="card-body d-flex flex-column">
+      </div>
+    </section>
 
-          <span class="badge text-bg-success mb-3 align-self-start">
-            Хит продаж
-          </span>
+    <!-- Популярные товары -->
+    <section class="container py-5">
 
-          <h3 class="card-title h5">Akko 3098N</h3>
+      <h2 class="mb-4">Популярные товары</h2>
 
-          <p class="card-text">
-            Беспроводная механическая клавиатура
-            с RGB-подсветкой.
-          </p>
+      <div class="row g-4">
 
-          <p class="fw-bold text-primary mt-auto">8 100 ₽</p>
+        <!-- Клавиатура -->
+        <div class="col-12 col-md-6 col-lg-4">
 
-          <a href="product.html" class="btn btn-primary">
-            Подробнее
-          </a>
+          <article class="card h-100">
+
+            <img
+              src="images/akko-3098n.jpg"
+              class="card-img-top product-image"
+              alt="Механическая клавиатура Akko 3098N"
+              loading="lazy"
+            >
+
+            <div class="card-body d-flex flex-column">
+
+              <span class="badge text-bg-success mb-3 align-self-start">
+                Хит продаж
+              </span>
+
+              <h3 class="card-title h5">
+                Akko 3098N
+              </h3>
+
+              <p class="card-text">
+                Беспроводная механическая клавиатура
+                с RGB-подсветкой.
+              </p>
+
+              <p class="fw-bold text-primary mt-auto">
+                8 100 ₽
+              </p>
+
+              <a
+                href="product.html?product=akko-3098n"
+                class="btn btn-primary">
+                Подробнее
+              </a>
+
+            </div>
+          </article>
         </div>
-      </article>
-    </div>
 
-    <!-- Мышь -->
-    <div class="col-12 col-md-6 col-lg-4">
-      <article class="card h-100">
-        <img
-        src="images/dream-machines-dm4-evo.jpg"
-          class="card-img-top product-image"
-          alt="Проводная игровая мышь Dream Machines DM4 Evo"
-          loading="lazy"
-        >
-        <div class="card-body d-flex flex-column">
+        <!-- Мышь -->
+        <div class="col-12 col-md-6 col-lg-4">
 
-          <h3 class="card-title h5">Dream Machines DM4 Evo</h3>
+          <article class="card h-100">
 
-          <p class="card-text">
-            Проводная игровая мышь с сенсором PixArt PMW3389
-            и RGB-подсветкой.
-          </p>
+            <img
+              src="images/dream-machines-dm4-evo.jpg"
+              class="card-img-top product-image"
+              alt="Проводная игровая мышь Dream Machines DM4 Evo"
+              loading="lazy"
+            >
 
-          <p class="fw-bold text-primary mt-auto">2 799 ₽</p>
+            <div class="card-body d-flex flex-column">
 
-          <a href="catalog.html" class="btn btn-primary">
-            Подробнее
-          </a>
+              <h3 class="card-title h5">
+                Dream Machines DM4 Evo
+              </h3>
+
+              <p class="card-text">
+                Проводная игровая мышь с сенсором PixArt PMW3389
+                и RGB-подсветкой.
+              </p>
+
+              <p class="fw-bold text-primary mt-auto">
+                2 799 ₽
+              </p>
+
+              <a
+                href="product.html?product=dm4-evo"
+                class="btn btn-primary">
+                Подробнее
+              </a>
+
+            </div>
+          </article>
         </div>
-      </article>
-    </div>
 
-    <!-- Наушники -->
-    <div class="col-12 col-md-6 col-lg-4">
-      <article class="card h-100">
-        <img
-        src="images/samsung-buds-fe.jpg"
-          class="card-img-top product-image"
-          alt="Беспроводные наушники Samsung Galaxy Buds FE"
-          loading="lazy"
->
-        <div class="card-body d-flex flex-column">
+        <!-- Наушники -->
+        <div class="col-12 col-md-6 col-lg-4">
 
-          <h3 class="card-title h5">Samsung Galaxy Buds FE</h3>
+          <article class="card h-100">
 
-          <p class="card-text">
-            Беспроводные наушники с активным шумоподавлением,
-            Bluetooth и сенсорным управлением.
-          </p>
+            <img
+              src="images/samsung-buds-fe.jpg"
+              class="card-img-top product-image"
+              alt="Беспроводные наушники Samsung Galaxy Buds FE"
+              loading="lazy"
+            >
 
-          <p class="fw-bold text-primary mt-auto">5 999 ₽</p>
+            <div class="card-body d-flex flex-column">
 
-          <a href="catalog.html" class="btn btn-primary">
-            Подробнее
-          </a>
+              <h3 class="card-title h5">
+                Samsung Galaxy Buds FE
+              </h3>
+
+              <p class="card-text">
+                Беспроводные наушники с активным шумоподавлением,
+                Bluetooth и сенсорным управлением.
+              </p>
+
+              <p class="fw-bold text-primary mt-auto">
+                5 999 ₽
+              </p>
+
+              <a
+                href="product.html?product=buds-fe"
+                class="btn btn-primary">
+                Подробнее
+              </a>
+
+            </div>
+          </article>
         </div>
-      </article>
-    </div>
 
-  </div>
-</section>
+      </div>
+    </section>
 
   </main>
 
+  <!-- Подвал сайта -->
   <footer class="bg-dark text-white text-center py-4">
+
     <div class="container">
+
       <p class="mb-0">
         &copy; 2026 ShopProject. Учебный проект.
       </p>
+
     </div>
   </footer>
 
@@ -204,5 +250,6 @@
     integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
     crossorigin="anonymous">
   </script>
+
 </body>
 </html>
